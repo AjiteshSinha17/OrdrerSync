@@ -1,0 +1,4242 @@
+[
+  {
+    "id": "b03d8164-08cf-464c-816f-fb08cdd0e944",
+    "orderNumber": "ORD-68545-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919123456789",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 24900,
+    "assignedEmployee": "Priya",
+    "status": "Delivered",
+    "createdAt": "2026-07-27T17:43:22.372Z",
+    "updatedAt": "2026-07-28T20:03:54.115Z",
+    "version": 2
+  },
+  {
+    "id": "d08d3924-dae9-44ee-912a-c72e74be8a57",
+    "orderNumber": "ORD-56587-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919786453120",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 49800,
+    "assignedEmployee": "Rahul",
+    "status": "Delivered",
+    "createdAt": "2026-07-27T17:43:22.372Z",
+    "updatedAt": "2026-07-27T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "b83010dd-db5b-48b1-836c-aa3d4fc2a846",
+    "orderNumber": "ORD-28701-XP",
+    "customerName": "Kriti Sanon",
+    "phone": "+919786453120",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 49300,
+    "assignedEmployee": "Rahul",
+    "status": "Cancelled",
+    "createdAt": "2026-07-27T16:43:22.372Z",
+    "updatedAt": "2026-07-27T16:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "17c84e48-9a43-40e7-978c-5d07e4b4957a",
+    "orderNumber": "ORD-32555-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919955443322",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 6,
+    "totalAmount": 211400,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-27T15:43:22.375Z",
+    "updatedAt": "2026-07-27T15:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "dc076c9d-fb5c-470d-999f-76622d5ebaf5",
+    "orderNumber": "ORD-41215-XP",
+    "customerName": "Amit Patel",
+    "phone": "+919876123456",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 182800,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-27T12:43:22.375Z",
+    "updatedAt": "2026-07-27T12:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "c34cb56f-7f7f-4a82-920f-4c3cf828a034",
+    "orderNumber": "ORD-73275-XP",
+    "customerName": "Ananya Pandey",
+    "phone": "+919456123789",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 9500,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-27T11:43:22.372Z",
+    "updatedAt": "2026-07-27T11:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "bb972d9c-63b1-4a1a-9710-d94131f9ef02",
+    "orderNumber": "ORD-77626-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919123456789",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 81900,
+    "assignedEmployee": "Neha",
+    "status": "Cancelled",
+    "createdAt": "2026-07-27T11:43:22.372Z",
+    "updatedAt": "2026-07-28T20:01:47.686Z",
+    "version": 2
+  },
+  {
+    "id": "5d305d58-2589-4fde-8e4a-2e6c2698f593",
+    "orderNumber": "ORD-82291-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919786453120",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 171700,
+    "assignedEmployee": "Rahul",
+    "status": "Cancelled",
+    "createdAt": "2026-07-27T11:43:22.372Z",
+    "updatedAt": "2026-07-27T11:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "073a35ab-6270-4fc6-8906-421ce9bf8794",
+    "orderNumber": "ORD-21673-XP",
+    "customerName": "Meera Kapoor",
+    "phone": "+919876543210",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 97700,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-27T10:43:22.372Z",
+    "updatedAt": "2026-07-27T10:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "a274b141-8b07-4c4f-88c6-bd719391ee19",
+    "orderNumber": "ORD-52183-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919234567890",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 81900,
+    "assignedEmployee": "Aman",
+    "status": "Packed",
+    "createdAt": "2026-07-27T10:43:22.372Z",
+    "updatedAt": "2026-07-27T10:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "b02d15a5-b5a7-4f70-ae7c-51720542e35b",
+    "orderNumber": "ORD-64202-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919876123456",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 77800,
+    "assignedEmployee": "Neha",
+    "status": "Pending",
+    "createdAt": "2026-07-27T10:43:22.372Z",
+    "updatedAt": "2026-07-27T10:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "d5dc1e9f-aa16-46ec-a7e6-967357ec977f",
+    "orderNumber": "ORD-98344-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919988776655",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 163800,
+    "assignedEmployee": "Aman",
+    "status": "Pending",
+    "createdAt": "2026-07-27T09:43:22.372Z",
+    "updatedAt": "2026-07-27T09:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "188394a0-3155-4785-b86c-ce8c071050c4",
+    "orderNumber": "ORD-91703-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919988776655",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 17800,
+    "assignedEmployee": "Neha",
+    "status": "Cancelled",
+    "createdAt": "2026-07-27T07:43:22.372Z",
+    "updatedAt": "2026-07-27T07:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "71a5d3ce-4217-4a32-8761-7a2d3050e212",
+    "orderNumber": "ORD-45530-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919876543210",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 104700,
+    "assignedEmployee": "Priya",
+    "status": "Packed",
+    "createdAt": "2026-07-27T05:43:22.372Z",
+    "updatedAt": "2026-07-27T05:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "abe2bef9-ea69-4bda-ae76-0bdae2c9553f",
+    "orderNumber": "ORD-89529-XP",
+    "customerName": "Ananya Pandey",
+    "phone": "+919123456789",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 137600,
+    "assignedEmployee": "Rahul",
+    "status": "Packed",
+    "createdAt": "2026-07-27T04:43:22.375Z",
+    "updatedAt": "2026-07-27T04:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "52e1fb1e-5fc0-4723-95a7-acb91af50b06",
+    "orderNumber": "ORD-15152-XP",
+    "customerName": "Ranveer Singh",
+    "phone": "+919234567890",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 163800,
+    "assignedEmployee": "Rahul",
+    "status": "Confirmed",
+    "createdAt": "2026-07-27T04:43:22.372Z",
+    "updatedAt": "2026-07-27T04:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "10f86031-a2e1-40f7-ba87-205cc34da195",
+    "orderNumber": "ORD-42849-XP",
+    "customerName": "Amit Patel",
+    "phone": "+919988776655",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 212700,
+    "assignedEmployee": "Aman",
+    "status": "Confirmed",
+    "createdAt": "2026-07-27T02:43:22.372Z",
+    "updatedAt": "2026-07-27T02:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "d0bd5034-bdd4-4455-acb1-7fbcc8772ed3",
+    "orderNumber": "ORD-75228-XP",
+    "customerName": "Meera Kapoor",
+    "phone": "+919876123456",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 78700,
+    "assignedEmployee": "Aman",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-26T23:43:22.375Z",
+    "updatedAt": "2026-07-26T23:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "befbf0a7-864d-4ae5-a936-6b369899d175",
+    "orderNumber": "ORD-30059-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919786453120",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 8900,
+    "assignedEmployee": "Aman",
+    "status": "Cancelled",
+    "createdAt": "2026-07-26T23:43:22.373Z",
+    "updatedAt": "2026-07-26T23:43:22.373Z",
+    "version": 1
+  },
+  {
+    "id": "359ee632-8f24-42c0-973f-b03fc605c072",
+    "orderNumber": "ORD-14489-XP",
+    "customerName": "Kriti Sanon",
+    "phone": "+919876543210",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 202700,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-26T23:43:22.372Z",
+    "updatedAt": "2026-07-26T23:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "4468a3a5-d3af-47be-926b-f4fe6d1abbb7",
+    "orderNumber": "ORD-68327-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919876543210",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 59800,
+    "assignedEmployee": "Ajitesh",
+    "status": "Delivered",
+    "createdAt": "2026-07-26T22:43:22.375Z",
+    "updatedAt": "2026-07-26T22:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "0e7c870f-23c9-4c48-93e9-512aa82d48ed",
+    "orderNumber": "ORD-64150-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919786453120",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 163800,
+    "assignedEmployee": "Priya",
+    "status": "Pending",
+    "createdAt": "2026-07-26T22:43:22.375Z",
+    "updatedAt": "2026-07-26T22:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "b55dc1ee-21b3-4acb-baef-edec3aafcb0c",
+    "orderNumber": "ORD-13868-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919123456789",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 193600,
+    "assignedEmployee": "Aman",
+    "status": "Confirmed",
+    "createdAt": "2026-07-26T21:43:22.372Z",
+    "updatedAt": "2026-07-26T21:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "086d95a5-c54c-4059-8e99-9c9075257c79",
+    "orderNumber": "ORD-68992-XP",
+    "customerName": "Alia Bhatt",
+    "phone": "+919234567890",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 72800,
+    "assignedEmployee": "Neha",
+    "status": "Pending",
+    "createdAt": "2026-07-26T21:43:22.372Z",
+    "updatedAt": "2026-07-26T21:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "b2427997-5d88-44b2-baa5-12ff12c87c8c",
+    "orderNumber": "ORD-30258-XP",
+    "customerName": "Meera Kapoor",
+    "phone": "+919988776655",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 163800,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-26T19:43:22.372Z",
+    "updatedAt": "2026-07-26T19:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "cc6ad5c9-7295-4c20-a333-8a8cc0b297be",
+    "orderNumber": "ORD-90850-XP",
+    "customerName": "Ayushmann Khurrana",
+    "phone": "+919955443322",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 7900,
+    "assignedEmployee": "Rahul",
+    "status": "Delivered",
+    "createdAt": "2026-07-26T12:43:22.375Z",
+    "updatedAt": "2026-07-26T12:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "4ed614c8-f24b-405e-b918-018aa88e933c",
+    "orderNumber": "ORD-73871-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919988776655",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 32700,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-26T12:43:22.372Z",
+    "updatedAt": "2026-07-26T12:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "f62bad04-f88a-4dce-aab9-97e88e85eee7",
+    "orderNumber": "ORD-34173-XP",
+    "customerName": "Aditya Roy",
+    "phone": "+919988776655",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 248500,
+    "assignedEmployee": "Priya",
+    "status": "Confirmed",
+    "createdAt": "2026-07-26T07:43:22.372Z",
+    "updatedAt": "2026-07-26T07:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "91d56c33-a372-420a-9924-dd09d8913dc6",
+    "orderNumber": "ORD-56618-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919876123456",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 15800,
+    "assignedEmployee": "Ajitesh",
+    "status": "Delivered",
+    "createdAt": "2026-07-26T03:43:22.373Z",
+    "updatedAt": "2026-07-26T03:43:22.373Z",
+    "version": 1
+  },
+  {
+    "id": "b8ddb96c-536c-4ac2-80a2-06dd070f253a",
+    "orderNumber": "ORD-94686-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919988776655",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 57700,
+    "assignedEmployee": "Rahul",
+    "status": "Delivered",
+    "createdAt": "2026-07-26T03:43:22.372Z",
+    "updatedAt": "2026-07-26T03:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "a432f2e0-00ae-4ef5-8807-074c3e0c7bb7",
+    "orderNumber": "ORD-63890-XP",
+    "customerName": "Amit Patel",
+    "phone": "+919876123456",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 65600,
+    "assignedEmployee": "Neha",
+    "status": "Pending",
+    "createdAt": "2026-07-25T23:43:22.372Z",
+    "updatedAt": "2026-07-25T23:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "c8a79ed9-be16-4067-be44-166e4df316fe",
+    "orderNumber": "ORD-63763-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919456123789",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 163800,
+    "assignedEmployee": "Aman",
+    "status": "Confirmed",
+    "createdAt": "2026-07-25T19:43:22.375Z",
+    "updatedAt": "2026-07-25T19:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "c10d7e2b-339b-48c7-b49d-c219152010b8",
+    "orderNumber": "ORD-66180-XP",
+    "customerName": "Aditya Roy",
+    "phone": "+919012345678",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 57900,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-25T17:43:22.375Z",
+    "updatedAt": "2026-07-25T17:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "30cde66f-8a82-4fd2-af3d-2cc80fd2cb44",
+    "orderNumber": "ORD-61582-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919988776655",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 99700,
+    "assignedEmployee": "Neha",
+    "status": "Confirmed",
+    "createdAt": "2026-07-25T14:43:22.372Z",
+    "updatedAt": "2026-07-25T14:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "b9b81519-8e2d-4c0e-8572-92b9ee5c03d5",
+    "orderNumber": "ORD-62045-XP",
+    "customerName": "Ranveer Singh",
+    "phone": "+919456123789",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 53700,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-25T14:43:22.372Z",
+    "updatedAt": "2026-07-25T14:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "cb597310-41c0-4775-90a4-b5f63cdf4de3",
+    "orderNumber": "ORD-77082-XP",
+    "customerName": "Alia Bhatt",
+    "phone": "+919234567890",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 26900,
+    "assignedEmployee": "Priya",
+    "status": "Cancelled",
+    "createdAt": "2026-07-25T13:43:22.372Z",
+    "updatedAt": "2026-07-25T13:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "c9cba1f0-1f83-494f-8026-cdab997382de",
+    "orderNumber": "ORD-65442-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919234567890",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 81900,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-25T12:43:22.372Z",
+    "updatedAt": "2026-07-25T12:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "a46687c6-e923-4e73-b859-53d587838901",
+    "orderNumber": "ORD-32030-XP",
+    "customerName": "Sunita Rao",
+    "phone": "+919955443322",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 57900,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-25T11:43:22.372Z",
+    "updatedAt": "2026-07-25T11:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "ca660517-927b-4b4f-9ee6-361ef58952ce",
+    "orderNumber": "ORD-30660-XP",
+    "customerName": "Deepika Padukone",
+    "phone": "+919876123456",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 102700,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-25T09:43:22.372Z",
+    "updatedAt": "2026-07-25T09:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "08062a34-a3ce-4013-a319-44f63304e738",
+    "orderNumber": "ORD-36542-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919876123456",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 37800,
+    "assignedEmployee": "Priya",
+    "status": "Delivered",
+    "createdAt": "2026-07-25T06:43:22.372Z",
+    "updatedAt": "2026-07-25T06:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "a08e17bf-b51b-4c8b-a33d-42c25d0d959a",
+    "orderNumber": "ORD-28475-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919955443322",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 159700,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-25T03:43:22.375Z",
+    "updatedAt": "2026-07-25T03:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "0d911601-8ed3-4517-b348-222b0d533a65",
+    "orderNumber": "ORD-54202-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919955443322",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 65600,
+    "assignedEmployee": "Priya",
+    "status": "Cancelled",
+    "createdAt": "2026-07-25T02:43:22.372Z",
+    "updatedAt": "2026-07-25T02:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "e8bddb94-db96-44bc-aed2-b832a9c6289f",
+    "orderNumber": "ORD-41185-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919786453120",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 36800,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-25T01:43:22.375Z",
+    "updatedAt": "2026-07-25T01:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "6527343d-1d9b-4146-a673-3c7fbe3cb188",
+    "orderNumber": "ORD-29474-XP",
+    "customerName": "Ayushmann Khurrana",
+    "phone": "+919955443322",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 181600,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-25T01:43:22.372Z",
+    "updatedAt": "2026-07-25T01:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "d7dc6390-1102-4c6f-ba6b-65d4868dfcab",
+    "orderNumber": "ORD-66089-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919786453120",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 49800,
+    "assignedEmployee": "Neha",
+    "status": "Pending",
+    "createdAt": "2026-07-24T18:43:22.372Z",
+    "updatedAt": "2026-07-24T18:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "5ff1dca0-e350-4db3-918a-06cf331dd68e",
+    "orderNumber": "ORD-60545-XP",
+    "customerName": "Amit Patel",
+    "phone": "+919876123456",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 29900,
+    "assignedEmployee": "Priya",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-24T18:43:22.372Z",
+    "updatedAt": "2026-07-24T18:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "fe5b91fb-7517-4bc3-b7f2-ade4a88c5fc2",
+    "orderNumber": "ORD-97872-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919012345678",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 90800,
+    "assignedEmployee": "Priya",
+    "status": "Confirmed",
+    "createdAt": "2026-07-24T17:43:22.372Z",
+    "updatedAt": "2026-07-24T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "15b9678c-1dba-4305-8d2e-c81888bbeb0d",
+    "orderNumber": "ORD-39993-XP",
+    "customerName": "Alia Bhatt",
+    "phone": "+919955443322",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 38900,
+    "assignedEmployee": "Neha",
+    "status": "Confirmed",
+    "createdAt": "2026-07-24T17:43:22.372Z",
+    "updatedAt": "2026-07-24T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "6fee44c5-a63f-4166-8d0c-87db2d2f356a",
+    "orderNumber": "ORD-17119-XP",
+    "customerName": "Alia Bhatt",
+    "phone": "+919012345678",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 26900,
+    "assignedEmployee": "Priya",
+    "status": "Pending",
+    "createdAt": "2026-07-24T16:43:22.372Z",
+    "updatedAt": "2026-07-24T16:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "25ee0684-8fb1-44f5-9cbe-90da99c202ef",
+    "orderNumber": "ORD-87841-XP",
+    "customerName": "Amit Patel",
+    "phone": "+919234567890",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 14900,
+    "assignedEmployee": "Priya",
+    "status": "Packed",
+    "createdAt": "2026-07-24T14:43:22.372Z",
+    "updatedAt": "2026-07-24T14:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "a3fa12e6-4da6-408d-a449-e9e81a48b756",
+    "orderNumber": "ORD-70376-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919456123789",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 211600,
+    "assignedEmployee": "Aman",
+    "status": "Pending",
+    "createdAt": "2026-07-24T13:43:22.372Z",
+    "updatedAt": "2026-07-24T13:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "275fb963-718a-401a-8f4d-38706bea9cab",
+    "orderNumber": "ORD-31311-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919988776655",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 84700,
+    "assignedEmployee": "Ajitesh",
+    "status": "Cancelled",
+    "createdAt": "2026-07-24T13:43:22.372Z",
+    "updatedAt": "2026-07-24T13:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "7bdbcfea-8ed6-4028-9e81-a7eaae855a31",
+    "orderNumber": "ORD-49462-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919234567890",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 44800,
+    "assignedEmployee": "Rahul",
+    "status": "Pending",
+    "createdAt": "2026-07-24T11:43:22.372Z",
+    "updatedAt": "2026-07-24T11:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "8730117b-dd2e-46cf-b0fb-d00138f868f9",
+    "orderNumber": "ORD-46043-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919786453120",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 68700,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-24T09:43:22.372Z",
+    "updatedAt": "2026-07-24T09:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "aa5e1a51-83d2-4f39-934d-b98c831039c7",
+    "orderNumber": "ORD-17807-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919012345678",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 24900,
+    "assignedEmployee": "Rahul",
+    "status": "Delivered",
+    "createdAt": "2026-07-24T09:43:22.372Z",
+    "updatedAt": "2026-07-24T09:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "8a3b219e-239a-4cf9-968b-d0ef100ae743",
+    "orderNumber": "ORD-15409-XP",
+    "customerName": "Meera Kapoor",
+    "phone": "+919955443322",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 93600,
+    "assignedEmployee": "Aman",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-24T07:43:22.372Z",
+    "updatedAt": "2026-07-24T07:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "a2edfd87-faec-45dc-9250-57276e121d8d",
+    "orderNumber": "ORD-11234-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919876123456",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 35800,
+    "assignedEmployee": "Rahul",
+    "status": "Confirmed",
+    "createdAt": "2026-07-24T04:43:22.375Z",
+    "updatedAt": "2026-07-24T04:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "9ee77b60-5fca-4daf-8c7f-204271a6af5c",
+    "orderNumber": "ORD-40850-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919876123456",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 137600,
+    "assignedEmployee": "Priya",
+    "status": "Confirmed",
+    "createdAt": "2026-07-24T00:43:22.372Z",
+    "updatedAt": "2026-07-24T00:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "d1075dae-5de7-4eab-8b8c-8eaf6b553108",
+    "orderNumber": "ORD-58523-XP",
+    "customerName": "Aditya Roy",
+    "phone": "+919321654987",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 29800,
+    "assignedEmployee": "Priya",
+    "status": "Delivered",
+    "createdAt": "2026-07-24T00:43:22.372Z",
+    "updatedAt": "2026-07-24T00:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "70320b71-3e6c-45a8-b92c-b159b75da8d1",
+    "orderNumber": "ORD-12139-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919786453120",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 19000,
+    "assignedEmployee": "Priya",
+    "status": "Confirmed",
+    "createdAt": "2026-07-23T22:43:22.372Z",
+    "updatedAt": "2026-07-23T22:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "fe040894-c1a1-44d0-9507-14542df9c83e",
+    "orderNumber": "ORD-22155-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919123456789",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 85700,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-23T21:43:22.372Z",
+    "updatedAt": "2026-07-23T21:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "e21fd537-53b2-4ade-ac82-91ea544e01f4",
+    "orderNumber": "ORD-64312-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919988776655",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 19000,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-23T20:43:22.375Z",
+    "updatedAt": "2026-07-23T20:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "17f4de73-e207-4eb9-a471-8813b87cac5f",
+    "orderNumber": "ORD-83243-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919876543210",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 9500,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-23T20:43:22.372Z",
+    "updatedAt": "2026-07-23T20:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "9126f531-0289-42b0-9d3a-9a5e26cadb5b",
+    "orderNumber": "ORD-43544-XP",
+    "customerName": "Alia Bhatt",
+    "phone": "+919456123789",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 74700,
+    "assignedEmployee": "Ajitesh",
+    "status": "Pending",
+    "createdAt": "2026-07-23T19:43:22.372Z",
+    "updatedAt": "2026-07-23T19:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "fc2cf2e7-bec3-43fb-8b08-71e6e37639ae",
+    "orderNumber": "ORD-30181-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919012345678",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 59800,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-23T17:43:22.372Z",
+    "updatedAt": "2026-07-23T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "7088606c-ae4f-4759-a662-7fc8f7b392de",
+    "orderNumber": "ORD-15865-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919321654987",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 34800,
+    "assignedEmployee": "Rahul",
+    "status": "Cancelled",
+    "createdAt": "2026-07-23T17:43:22.372Z",
+    "updatedAt": "2026-07-23T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "9ade89e2-b267-4dbd-b724-95cc126e2ac9",
+    "orderNumber": "ORD-84608-XP",
+    "customerName": "Ananya Pandey",
+    "phone": "+919234567890",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 241600,
+    "assignedEmployee": "Rahul",
+    "status": "Delivered",
+    "createdAt": "2026-07-23T16:43:22.375Z",
+    "updatedAt": "2026-07-23T16:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "a9c87a4a-96dc-4a2e-9265-257e51cc46ed",
+    "orderNumber": "ORD-52808-XP",
+    "customerName": "Amit Patel",
+    "phone": "+919955443322",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 81900,
+    "assignedEmployee": "Rahul",
+    "status": "Pending",
+    "createdAt": "2026-07-23T16:43:22.372Z",
+    "updatedAt": "2026-07-23T16:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "f3b003b7-7035-4362-b38a-fa264e13358c",
+    "orderNumber": "ORD-55871-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919321654987",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 58700,
+    "assignedEmployee": "Priya",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-23T15:43:22.375Z",
+    "updatedAt": "2026-07-23T15:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "55477149-6057-40c2-9642-6452fda0ceca",
+    "orderNumber": "ORD-51166-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919988776655",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 47600,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-23T14:43:22.375Z",
+    "updatedAt": "2026-07-23T14:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "b8b32c34-8ccc-4c09-a3a7-3ac7c0101fe7",
+    "orderNumber": "ORD-71474-XP",
+    "customerName": "Ananya Pandey",
+    "phone": "+919876543210",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 65600,
+    "assignedEmployee": "Aman",
+    "status": "Cancelled",
+    "createdAt": "2026-07-23T13:43:22.372Z",
+    "updatedAt": "2026-07-23T13:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "0026b369-3f77-452f-b95d-a8881903d751",
+    "orderNumber": "ORD-71143-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919123456789",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 89800,
+    "assignedEmployee": "Neha",
+    "status": "Delivered",
+    "createdAt": "2026-07-23T10:43:22.375Z",
+    "updatedAt": "2026-07-23T10:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "2008f326-02c2-4746-9867-5f58256491f7",
+    "orderNumber": "ORD-83275-XP",
+    "customerName": "Ananya Pandey",
+    "phone": "+919955443322",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 33600,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-23T07:43:22.375Z",
+    "updatedAt": "2026-07-23T07:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "8fa5c763-b0eb-477b-bf26-1d5beb571178",
+    "orderNumber": "ORD-39368-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919876123456",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 78800,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-23T07:43:22.372Z",
+    "updatedAt": "2026-07-23T07:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "acf29955-8c3b-47bf-8d87-12a2d9243579",
+    "orderNumber": "ORD-57910-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919012345678",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 182200,
+    "assignedEmployee": "Priya",
+    "status": "Packed",
+    "createdAt": "2026-07-23T07:43:22.372Z",
+    "updatedAt": "2026-07-23T07:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "9a0cd23c-7775-477a-8a81-aaa2863255ec",
+    "orderNumber": "ORD-86461-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919876123456",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 67700,
+    "assignedEmployee": "Neha",
+    "status": "Delivered",
+    "createdAt": "2026-07-23T05:43:22.372Z",
+    "updatedAt": "2026-07-23T05:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "4ed88eae-f815-429d-82c5-864338132705",
+    "orderNumber": "ORD-86942-XP",
+    "customerName": "Sunita Rao",
+    "phone": "+919786453120",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 59700,
+    "assignedEmployee": "Neha",
+    "status": "Confirmed",
+    "createdAt": "2026-07-22T20:43:22.375Z",
+    "updatedAt": "2026-07-22T20:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "adc34a86-b30f-4a59-9903-4dbc94669063",
+    "orderNumber": "ORD-29920-XP",
+    "customerName": "Sunita Rao",
+    "phone": "+919955443322",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 6,
+    "totalAmount": 232600,
+    "assignedEmployee": "Aman",
+    "status": "Packed",
+    "createdAt": "2026-07-22T20:43:22.372Z",
+    "updatedAt": "2026-07-22T20:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "74a77942-5f21-48f3-ae58-5f906291626a",
+    "orderNumber": "ORD-30528-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919955443322",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 193600,
+    "assignedEmployee": "Rahul",
+    "status": "Packed",
+    "createdAt": "2026-07-22T19:43:22.372Z",
+    "updatedAt": "2026-07-22T19:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "c7cb6039-c642-4531-b354-b802c2384140",
+    "orderNumber": "ORD-56002-XP",
+    "customerName": "Ayushmann Khurrana",
+    "phone": "+919988776655",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 77800,
+    "assignedEmployee": "Aman",
+    "status": "Pending",
+    "createdAt": "2026-07-22T12:43:22.372Z",
+    "updatedAt": "2026-07-22T12:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "b6efbfba-a3f1-4ad8-8d0d-7a3233802ed6",
+    "orderNumber": "ORD-52626-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919876543210",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 7900,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-22T10:43:22.372Z",
+    "updatedAt": "2026-07-22T10:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "42f464eb-799d-4aa9-9551-418a8d3923a7",
+    "orderNumber": "ORD-92236-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919876123456",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 116500,
+    "assignedEmployee": "Priya",
+    "status": "Cancelled",
+    "createdAt": "2026-07-22T09:43:22.372Z",
+    "updatedAt": "2026-07-22T09:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "4131a38d-78a0-48fb-8627-12cc941bbcaa",
+    "orderNumber": "ORD-45006-XP",
+    "customerName": "Kriti Sanon",
+    "phone": "+919234567890",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 27300,
+    "assignedEmployee": "Aman",
+    "status": "Pending",
+    "createdAt": "2026-07-22T06:43:22.373Z",
+    "updatedAt": "2026-07-22T06:43:22.373Z",
+    "version": 1
+  },
+  {
+    "id": "1fc0775e-6198-4f2c-bab5-4270f818474f",
+    "orderNumber": "ORD-97384-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919876123456",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 38900,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-22T03:43:22.372Z",
+    "updatedAt": "2026-07-22T03:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "c4491f45-3eee-4018-8552-9efc2f5ebaca",
+    "orderNumber": "ORD-98809-XP",
+    "customerName": "Ananya Pandey",
+    "phone": "+919321654987",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 181600,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-22T02:43:22.372Z",
+    "updatedAt": "2026-07-22T02:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "b84aa46f-4d78-4735-90d9-12e48c7f34d3",
+    "orderNumber": "ORD-10153-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919988776655",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 6,
+    "totalAmount": 105400,
+    "assignedEmployee": "Aman",
+    "status": "Pending",
+    "createdAt": "2026-07-22T01:43:22.372Z",
+    "updatedAt": "2026-07-22T01:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "d8ed47d2-5b3e-4e6a-9a6f-28d74615349e",
+    "orderNumber": "ORD-56553-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919234567890",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 48900,
+    "assignedEmployee": "Priya",
+    "status": "Pending",
+    "createdAt": "2026-07-22T00:43:22.372Z",
+    "updatedAt": "2026-07-22T00:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "ef9cdb3f-7971-41fd-ba2f-08f0ca77ead7",
+    "orderNumber": "ORD-88086-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919234567890",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 178700,
+    "assignedEmployee": "Ajitesh",
+    "status": "Cancelled",
+    "createdAt": "2026-07-21T20:43:22.372Z",
+    "updatedAt": "2026-07-21T20:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "f7d9fb10-9824-4aa0-a91f-9e5e9ff0e6ef",
+    "orderNumber": "ORD-47476-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919012345678",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 93600,
+    "assignedEmployee": "Priya",
+    "status": "Packed",
+    "createdAt": "2026-07-21T19:43:22.375Z",
+    "updatedAt": "2026-07-21T19:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "9e16ff1a-8003-4d76-8523-0ee242fe014c",
+    "orderNumber": "ORD-73778-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919234567890",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 77800,
+    "assignedEmployee": "Priya",
+    "status": "Delivered",
+    "createdAt": "2026-07-21T19:43:22.373Z",
+    "updatedAt": "2026-07-21T19:43:22.373Z",
+    "version": 1
+  },
+  {
+    "id": "ae437d8c-fb20-4577-8ffa-6f26750af98d",
+    "orderNumber": "ORD-22842-XP",
+    "customerName": "Deepika Padukone",
+    "phone": "+919123456789",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 63600,
+    "assignedEmployee": "Ajitesh",
+    "status": "Confirmed",
+    "createdAt": "2026-07-21T19:43:22.372Z",
+    "updatedAt": "2026-07-21T19:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "ecf7b7ce-d920-43ec-99eb-75e6e2869e8a",
+    "orderNumber": "ORD-19122-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919234567890",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 78200,
+    "assignedEmployee": "Neha",
+    "status": "Pending",
+    "createdAt": "2026-07-21T17:43:22.372Z",
+    "updatedAt": "2026-07-21T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "19adc97d-ac3c-493d-8b45-c8be9a159f6e",
+    "orderNumber": "ORD-50338-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919321654987",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 19000,
+    "assignedEmployee": "Ajitesh",
+    "status": "Delivered",
+    "createdAt": "2026-07-21T16:43:22.372Z",
+    "updatedAt": "2026-07-21T16:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "95ea7e40-9acb-4f8f-a224-26bada59d4a6",
+    "orderNumber": "ORD-28637-XP",
+    "customerName": "Sunita Rao",
+    "phone": "+919786453120",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 29900,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-21T16:43:22.372Z",
+    "updatedAt": "2026-07-21T16:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "3b48c67c-e453-4b74-af91-38c798ed57e8",
+    "orderNumber": "ORD-94911-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919988776655",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 68700,
+    "assignedEmployee": "Rahul",
+    "status": "Delivered",
+    "createdAt": "2026-07-21T15:43:22.371Z",
+    "updatedAt": "2026-07-21T15:43:22.371Z",
+    "version": 1
+  },
+  {
+    "id": "1cfd2501-a8bf-4fc9-9f1f-6eee8f3e5ede",
+    "orderNumber": "ORD-90039-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919012345678",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 38900,
+    "assignedEmployee": "Ajitesh",
+    "status": "Pending",
+    "createdAt": "2026-07-21T13:43:22.375Z",
+    "updatedAt": "2026-07-21T13:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "85ffa6de-a716-4911-966d-e1a4b9d9e391",
+    "orderNumber": "ORD-22985-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919876543210",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 136700,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-21T13:43:22.373Z",
+    "updatedAt": "2026-07-21T13:43:22.373Z",
+    "version": 1
+  },
+  {
+    "id": "170fff14-af0e-4ee8-a87f-1a15ad8ad372",
+    "orderNumber": "ORD-96829-XP",
+    "customerName": "Alia Bhatt",
+    "phone": "+919123456789",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 228500,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-21T11:43:22.375Z",
+    "updatedAt": "2026-07-21T11:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "0a8b01ec-53db-4a73-9c5e-23216ecb5791",
+    "orderNumber": "ORD-28015-XP",
+    "customerName": "Aditya Roy",
+    "phone": "+919955443322",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 17800,
+    "assignedEmployee": "Ajitesh",
+    "status": "Pending",
+    "createdAt": "2026-07-21T11:43:22.372Z",
+    "updatedAt": "2026-07-21T11:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "563a3e9b-f9f9-4dd9-8be5-2af76b90c41b",
+    "orderNumber": "ORD-94820-XP",
+    "customerName": "Sunita Rao",
+    "phone": "+919988776655",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 89600,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-21T06:43:22.372Z",
+    "updatedAt": "2026-07-21T06:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "276f0bc4-012c-4bf4-afb4-d7d883b98c33",
+    "orderNumber": "ORD-98870-XP",
+    "customerName": "Ranveer Singh",
+    "phone": "+919988776655",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 39300,
+    "assignedEmployee": "Neha",
+    "status": "Cancelled",
+    "createdAt": "2026-07-21T04:43:22.372Z",
+    "updatedAt": "2026-07-21T04:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "c3520044-4b1e-4ea6-a84e-4cf6e0e682eb",
+    "orderNumber": "ORD-20757-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919234567890",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 14900,
+    "assignedEmployee": "Neha",
+    "status": "Pending",
+    "createdAt": "2026-07-21T01:43:22.373Z",
+    "updatedAt": "2026-07-21T01:43:22.373Z",
+    "version": 1
+  },
+  {
+    "id": "f9fd6118-887b-44e4-bcc8-4195928d8310",
+    "orderNumber": "ORD-88271-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919321654987",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 163800,
+    "assignedEmployee": "Priya",
+    "status": "Cancelled",
+    "createdAt": "2026-07-21T01:43:22.372Z",
+    "updatedAt": "2026-07-21T01:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "88d053e3-c177-403b-bc75-8906ec2cf4ed",
+    "orderNumber": "ORD-75997-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919456123789",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 77600,
+    "assignedEmployee": "Neha",
+    "status": "Confirmed",
+    "createdAt": "2026-07-21T00:43:22.375Z",
+    "updatedAt": "2026-07-21T00:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "988fa71f-c54c-4cf1-aded-6a27c2ad6c74",
+    "orderNumber": "ORD-69034-XP",
+    "customerName": "Alia Bhatt",
+    "phone": "+919988776655",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 193700,
+    "assignedEmployee": "Rahul",
+    "status": "Pending",
+    "createdAt": "2026-07-20T23:43:22.372Z",
+    "updatedAt": "2026-07-20T23:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "4e29ded8-f636-421e-a45f-2650362f25ae",
+    "orderNumber": "ORD-40875-XP",
+    "customerName": "Ananya Pandey",
+    "phone": "+919876123456",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 179600,
+    "assignedEmployee": "Aman",
+    "status": "Pending",
+    "createdAt": "2026-07-20T22:43:22.372Z",
+    "updatedAt": "2026-07-20T22:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "99ba0399-ccfd-4668-b7b1-00da0710394a",
+    "orderNumber": "ORD-43772-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919876543210",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 107700,
+    "assignedEmployee": "Aman",
+    "status": "Confirmed",
+    "createdAt": "2026-07-20T18:43:22.375Z",
+    "updatedAt": "2026-07-20T18:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "8c7cf5dc-d6b7-4c65-9329-b5289a375829",
+    "orderNumber": "ORD-54132-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919321654987",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 7900,
+    "assignedEmployee": "Priya",
+    "status": "Packed",
+    "createdAt": "2026-07-20T18:43:22.372Z",
+    "updatedAt": "2026-07-20T18:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "019b8d5c-fe0f-4448-a38d-45c936234f86",
+    "orderNumber": "ORD-22688-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919955443322",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 81900,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-20T17:43:22.375Z",
+    "updatedAt": "2026-07-20T17:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "8ed656e7-f4b4-45af-805c-a2a67a382149",
+    "orderNumber": "ORD-82957-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919876123456",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 29800,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-20T17:43:22.372Z",
+    "updatedAt": "2026-07-20T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "578a534c-55b9-4c25-b12c-0c3410aa6d97",
+    "orderNumber": "ORD-29940-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919321654987",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 49800,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-20T17:43:22.372Z",
+    "updatedAt": "2026-07-20T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "3469d387-b621-4264-ac41-296639c43e53",
+    "orderNumber": "ORD-39854-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919456123789",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 92700,
+    "assignedEmployee": "Aman",
+    "status": "Cancelled",
+    "createdAt": "2026-07-20T11:43:22.375Z",
+    "updatedAt": "2026-07-20T11:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "289e08f2-3858-4679-9950-90a787903af2",
+    "orderNumber": "ORD-23179-XP",
+    "customerName": "Ayushmann Khurrana",
+    "phone": "+919012345678",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 161600,
+    "assignedEmployee": "Priya",
+    "status": "Confirmed",
+    "createdAt": "2026-07-20T10:43:22.372Z",
+    "updatedAt": "2026-07-20T10:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "5859ea51-8429-4799-8aff-f9a46d912649",
+    "orderNumber": "ORD-83327-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919234567890",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 59800,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-20T10:43:22.372Z",
+    "updatedAt": "2026-07-20T10:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "4f154a13-36b2-48ec-a684-7576cd624e47",
+    "orderNumber": "ORD-55405-XP",
+    "customerName": "Sunita Rao",
+    "phone": "+919012345678",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 106600,
+    "assignedEmployee": "Priya",
+    "status": "Pending",
+    "createdAt": "2026-07-20T09:43:22.372Z",
+    "updatedAt": "2026-07-20T09:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "f7ad0c48-61cd-465a-bbc4-0be6ad4ce7c0",
+    "orderNumber": "ORD-28240-XP",
+    "customerName": "Ayushmann Khurrana",
+    "phone": "+919123456789",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 24900,
+    "assignedEmployee": "Rahul",
+    "status": "Delivered",
+    "createdAt": "2026-07-20T08:43:22.372Z",
+    "updatedAt": "2026-07-20T08:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "83186186-8dff-4b72-9613-954e147dfcd8",
+    "orderNumber": "ORD-34933-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919955443322",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 7900,
+    "assignedEmployee": "Ajitesh",
+    "status": "Cancelled",
+    "createdAt": "2026-07-20T04:43:22.372Z",
+    "updatedAt": "2026-07-20T04:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "0b0d3aa5-b737-4cca-bac8-7f1226d6fba2",
+    "orderNumber": "ORD-11576-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919234567890",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 120800,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-20T03:43:22.375Z",
+    "updatedAt": "2026-07-20T03:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "d0f8c77d-34d2-48b0-a6b9-ffabbad63119",
+    "orderNumber": "ORD-37482-XP",
+    "customerName": "Ranveer Singh",
+    "phone": "+919876543210",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 7900,
+    "assignedEmployee": "Rahul",
+    "status": "Pending",
+    "createdAt": "2026-07-20T02:43:22.372Z",
+    "updatedAt": "2026-07-20T02:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "4cf293c8-ab68-4c56-94a2-724106692865",
+    "orderNumber": "ORD-87662-XP",
+    "customerName": "Ayushmann Khurrana",
+    "phone": "+919988776655",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 77800,
+    "assignedEmployee": "Ajitesh",
+    "status": "Pending",
+    "createdAt": "2026-07-20T01:43:22.372Z",
+    "updatedAt": "2026-07-20T01:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "3397f6e5-f270-4542-8ba2-dd2cc82e9faa",
+    "orderNumber": "ORD-20024-XP",
+    "customerName": "Priya Varma",
+    "phone": "+919321654987",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 6,
+    "totalAmount": 198600,
+    "assignedEmployee": "Neha",
+    "status": "Cancelled",
+    "createdAt": "2026-07-19T23:43:22.372Z",
+    "updatedAt": "2026-07-19T23:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "98801756-960b-4f94-9adf-a18112b5ba4b",
+    "orderNumber": "ORD-62048-XP",
+    "customerName": "Deepika Padukone",
+    "phone": "+919456123789",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 208600,
+    "assignedEmployee": "Rahul",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-19T22:43:22.372Z",
+    "updatedAt": "2026-07-19T22:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "fa469893-28f9-4d35-8393-0c9a5a07c7c6",
+    "orderNumber": "ORD-73672-XP",
+    "customerName": "Deepika Padukone",
+    "phone": "+919988776655",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 17800,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-19T21:43:22.375Z",
+    "updatedAt": "2026-07-19T21:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "6ede03bc-6d31-49fc-b751-5f5709faab28",
+    "orderNumber": "ORD-42902-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919321654987",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 77800,
+    "assignedEmployee": "Priya",
+    "status": "Delivered",
+    "createdAt": "2026-07-19T16:43:22.375Z",
+    "updatedAt": "2026-07-19T16:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "1151a46a-fb5c-47fc-856b-51830153bb79",
+    "orderNumber": "ORD-19628-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919876543210",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 79600,
+    "assignedEmployee": "Ajitesh",
+    "status": "Confirmed",
+    "createdAt": "2026-07-19T14:43:22.372Z",
+    "updatedAt": "2026-07-19T14:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "c92a862d-9944-4f84-bcc1-9049d045cfa2",
+    "orderNumber": "ORD-13085-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919012345678",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 65600,
+    "assignedEmployee": "Ajitesh",
+    "status": "Pending",
+    "createdAt": "2026-07-19T13:43:22.372Z",
+    "updatedAt": "2026-07-19T13:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "12b1e34a-d07e-442a-b569-07b3cc4cf482",
+    "orderNumber": "ORD-48563-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919876543210",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 90800,
+    "assignedEmployee": "Rahul",
+    "status": "Confirmed",
+    "createdAt": "2026-07-19T11:43:22.372Z",
+    "updatedAt": "2026-07-19T11:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "3ccc0ad3-da61-4760-8bd6-0ea7c44c315d",
+    "orderNumber": "ORD-60670-XP",
+    "customerName": "Ranveer Singh",
+    "phone": "+919876543210",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 7900,
+    "assignedEmployee": "Rahul",
+    "status": "Confirmed",
+    "createdAt": "2026-07-19T10:43:22.372Z",
+    "updatedAt": "2026-07-19T10:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "a8914acf-c4c4-42db-a254-3e46fce962f2",
+    "orderNumber": "ORD-99320-XP",
+    "customerName": "Kriti Sanon",
+    "phone": "+919456123789",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      }
+    ],
+    "quantity": 1,
+    "totalAmount": 29900,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-19T09:43:22.375Z",
+    "updatedAt": "2026-07-19T09:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "8afb6978-6415-4447-9653-f99b84457684",
+    "orderNumber": "ORD-36882-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919786453120",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 39800,
+    "assignedEmployee": "Rahul",
+    "status": "Pending",
+    "createdAt": "2026-07-19T09:43:22.375Z",
+    "updatedAt": "2026-07-19T09:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "cba368ea-cb40-4f52-9551-f9e431b1c6a0",
+    "orderNumber": "ORD-10610-XP",
+    "customerName": "Kiara Advani",
+    "phone": "+919321654987",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 177500,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-19T09:43:22.372Z",
+    "updatedAt": "2026-07-19T09:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "7d220072-b670-4af1-93c7-7137912a1835",
+    "orderNumber": "ORD-74320-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919876543210",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 1,
+        "price": 38900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 65800,
+    "assignedEmployee": "Neha",
+    "status": "Cancelled",
+    "createdAt": "2026-07-19T06:43:22.372Z",
+    "updatedAt": "2026-07-19T06:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "6d8a7044-050a-4dde-bf2f-9e3504762768",
+    "orderNumber": "ORD-71965-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919456123789",
+    "address": "12/B, MG Road",
+    "city": "South Delhi",
+    "state": "Delhi",
+    "postalCode": "110001",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 30700,
+    "assignedEmployee": "Ajitesh",
+    "status": "Pending",
+    "createdAt": "2026-07-19T05:43:22.372Z",
+    "updatedAt": "2026-07-19T05:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "2a99c73a-61c1-437e-94ac-d73dc48de6eb",
+    "orderNumber": "ORD-16746-XP",
+    "customerName": "Kriti Sanon",
+    "phone": "+919988776655",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 35800,
+    "assignedEmployee": "Rahul",
+    "status": "Cancelled",
+    "createdAt": "2026-07-19T04:43:22.372Z",
+    "updatedAt": "2026-07-19T04:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "c3e434e4-97d5-4eaa-ab3e-0a6f8386b3f3",
+    "orderNumber": "ORD-20086-XP",
+    "customerName": "Suresh Raina",
+    "phone": "+919955443322",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 1,
+        "price": 24900
+      },
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 166600,
+    "assignedEmployee": "Neha",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-19T00:43:22.372Z",
+    "updatedAt": "2026-07-19T00:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "782a2a65-24ed-452a-8ac9-4d659efd6fa6",
+    "orderNumber": "ORD-75277-XP",
+    "customerName": "Sunita Rao",
+    "phone": "+919988776655",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 159700,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-18T23:43:22.372Z",
+    "updatedAt": "2026-07-18T23:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "9d98cf93-768e-4462-b197-038a3afb8a35",
+    "orderNumber": "ORD-86443-XP",
+    "customerName": "Kriti Sanon",
+    "phone": "+919786453120",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 159700,
+    "assignedEmployee": "Ajitesh",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-18T22:43:22.372Z",
+    "updatedAt": "2026-07-18T22:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "3b5e759a-923f-4e03-ae9c-67e6755242a3",
+    "orderNumber": "ORD-10196-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919988776655",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 64700,
+    "assignedEmployee": "Priya",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-18T22:43:22.372Z",
+    "updatedAt": "2026-07-18T22:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "fb771912-8b2d-400d-acb1-e7d48c7db673",
+    "orderNumber": "ORD-66245-XP",
+    "customerName": "Julianne Moore",
+    "phone": "+919234567890",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 1,
+        "price": 9500
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 57100,
+    "assignedEmployee": "Aman",
+    "status": "Confirmed",
+    "createdAt": "2026-07-18T20:43:22.372Z",
+    "updatedAt": "2026-07-18T20:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "26d5097f-01e6-40bc-8804-8c35d1eee866",
+    "orderNumber": "ORD-30105-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919321654987",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 2,
+        "price": 29900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 1,
+        "price": 81900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 141700,
+    "assignedEmployee": "Aman",
+    "status": "Confirmed",
+    "createdAt": "2026-07-18T19:43:22.375Z",
+    "updatedAt": "2026-07-18T19:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "0dc66c94-7f11-4c9f-87fa-4e6e543c0e91",
+    "orderNumber": "ORD-40043-XP",
+    "customerName": "Siddharth Malhotra",
+    "phone": "+919456123789",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 54500,
+    "assignedEmployee": "Neha",
+    "status": "Packed",
+    "createdAt": "2026-07-18T17:43:22.372Z",
+    "updatedAt": "2026-07-18T17:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "41c76513-e5cd-4279-a66c-ef528f9ff19d",
+    "orderNumber": "ORD-92466-XP",
+    "customerName": "Rajkummar Rao",
+    "phone": "+919955443322",
+    "address": "4521 Sunset Blvd",
+    "city": "Los Angeles",
+    "state": "California",
+    "postalCode": "90027",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 95600,
+    "assignedEmployee": "Aman",
+    "status": "Packed",
+    "createdAt": "2026-07-18T13:43:22.375Z",
+    "updatedAt": "2026-07-18T13:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "2d80c4ac-43a3-459a-98bb-1e2cb636b432",
+    "orderNumber": "ORD-73206-XP",
+    "customerName": "Meera Kapoor",
+    "phone": "+919321654987",
+    "address": "Flat 103, Hiranandani Gardens",
+    "city": "Powai, Mumbai",
+    "state": "Maharashtra",
+    "postalCode": "400076",
+    "products": [
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 2,
+    "totalAmount": 19000,
+    "assignedEmployee": "Aman",
+    "status": "Delivered",
+    "createdAt": "2026-07-18T07:43:22.375Z",
+    "updatedAt": "2026-07-18T07:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "75961dc6-961e-4d82-9724-896d3a86c71e",
+    "orderNumber": "ORD-97272-XP",
+    "customerName": "Vikram Singh",
+    "phone": "+919234567890",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      },
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 2,
+        "price": 8900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      }
+    ],
+    "quantity": 6,
+    "totalAmount": 145400,
+    "assignedEmployee": "Ajitesh",
+    "status": "Cancelled",
+    "createdAt": "2026-07-18T07:43:22.372Z",
+    "updatedAt": "2026-07-18T07:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "ed55f744-0949-4258-bec4-b9cbcd34e4fa",
+    "orderNumber": "ORD-61125-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919456123789",
+    "address": "A-42, Sky Tower, Sector 62",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "postalCode": "201301",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 1,
+        "price": 14900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 178700,
+    "assignedEmployee": "Ajitesh",
+    "status": "Packed",
+    "createdAt": "2026-07-18T05:43:22.372Z",
+    "updatedAt": "2026-07-18T05:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "5674958b-8bbd-4b1d-9446-186eb0e2df28",
+    "orderNumber": "ORD-81158-XP",
+    "customerName": "Rohan Sharma",
+    "phone": "+919876543210",
+    "address": "Flat 202, Green Avenue",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "postalCode": "122001",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "Dell UltraSharp 27\" 4K Monitor",
+        "quantity": 2,
+        "price": 38900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 86700,
+    "assignedEmployee": "Neha",
+    "status": "Confirmed",
+    "createdAt": "2026-07-18T04:43:22.372Z",
+    "updatedAt": "2026-07-18T04:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "b5748033-dd99-4785-9063-c6500b380463",
+    "orderNumber": "ORD-44104-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919456123789",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Sony WH-1000XM5 Headphones",
+        "quantity": 1,
+        "price": 29900
+      },
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Kindle Paperwhite 16GB",
+        "quantity": 2,
+        "price": 14900
+      }
+    ],
+    "quantity": 5,
+    "totalAmount": 223500,
+    "assignedEmployee": "Neha",
+    "status": "Cancelled",
+    "createdAt": "2026-07-18T02:43:22.375Z",
+    "updatedAt": "2026-07-18T02:43:22.375Z",
+    "version": 1
+  },
+  {
+    "id": "f46b132f-5750-46a5-9090-f5567ce2dc50",
+    "orderNumber": "ORD-12306-XP",
+    "customerName": "Karan Johar",
+    "phone": "+919321654987",
+    "address": "Building 4B, Kormangala 5th Block",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560095",
+    "products": [
+      {
+        "name": "iPad Pro 11-inch M2",
+        "quantity": 2,
+        "price": 81900
+      },
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 1,
+        "price": 7900
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 171700,
+    "assignedEmployee": "Neha",
+    "status": "Delivered",
+    "createdAt": "2026-07-18T02:43:22.372Z",
+    "updatedAt": "2026-07-18T02:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "eac3d7f2-1f1c-4add-a0ad-873eba351013",
+    "orderNumber": "ORD-85073-XP",
+    "customerName": "Varun Dhawan",
+    "phone": "+919234567890",
+    "address": "55, Banjara Hills Road No 3",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "500034",
+    "products": [
+      {
+        "name": "Logitech C920 HD Pro Webcam",
+        "quantity": 2,
+        "price": 7900
+      },
+      {
+        "name": "AirPods Pro 2nd Gen",
+        "quantity": 2,
+        "price": 24900
+      }
+    ],
+    "quantity": 4,
+    "totalAmount": 65600,
+    "assignedEmployee": "Priya",
+    "status": "Packed",
+    "createdAt": "2026-07-17T20:43:22.372Z",
+    "updatedAt": "2026-07-17T20:43:22.372Z",
+    "version": 1
+  },
+  {
+    "id": "f880cc7a-81f8-43b8-8344-b4f2be057dc4",
+    "orderNumber": "ORD-26088-XP",
+    "customerName": "Ranveer Singh",
+    "phone": "+919786453120",
+    "address": "22, Salt Lake Sector 5",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "postalCode": "700091",
+    "products": [
+      {
+        "name": "MX Master 3S Wireless Mouse",
+        "quantity": 1,
+        "price": 8900
+      },
+      {
+        "name": "Keychron K2 V2 Mechanical Keyboard",
+        "quantity": 2,
+        "price": 9500
+      }
+    ],
+    "quantity": 3,
+    "totalAmount": 27900,
+    "assignedEmployee": "Aman",
+    "status": "OutForDelivery",
+    "createdAt": "2026-07-17T20:43:22.372Z",
+    "updatedAt": "2026-07-17T20:43:22.372Z",
+    "version": 1
+  }
+]
