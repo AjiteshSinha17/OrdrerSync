@@ -31,6 +31,11 @@ app.use((req, res, next) => {
   next();
 });
 
+// Lightweight liveness probe (does not check database readiness).
+app.get('/health', (_req, res) => {
+  res.status(200).json({ status: 'ok' });
+});
+
 // Map API Routes
 app.use(apiPrefix, apiRouter);
 
