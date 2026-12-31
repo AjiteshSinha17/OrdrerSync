@@ -35,7 +35,14 @@ jobs:
           NODE_ENV: production
           PORT: '3000'
         run: |
-          npm start > /tmp/ordersync-server.log 2>&1 &
+          node dist/server.js > /tmp/ordersync-server.log 2>&1 &
           server_pid=$!
           trap 'kill "$server_pid" 2>/dev/null || true; cat /tmp/ordersync-server.log' EXIT
           curl --fail --silent --show-error --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:3000/health | grep -q '"status":"ok"'
+          status=$(curl --silent --output /tmp/ordersync-404.json --write-out '%{http_code}' http://127.0.0.1:3000/__missing_route)
+          test "$status" = '404'
+          node -e 'const assert = require("node:assert/strict"); assert.equal(require("/tmp/ordersync-404.json").success, false)'
+          kill -TERM "$server_pid"
+          # The HTTP server must exit cleanly when the orchestrator stops it.
+          timeout 15s tail --pid="$server_pid" -f /dev/null
+          wait "$server_pid"
