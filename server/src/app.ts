@@ -1,4 +1,5 @@
 import express from 'express';
+import { randomUUID } from 'node:crypto';
 import cors from 'cors';
 import helmet from 'helmet';
 import dotenv from 'dotenv';
@@ -14,22 +15,27 @@ const apiPrefix = process.env.API_PREFIX || '/api/v1';
 // Security Middlewares
 app.use(helmet());
 app.use(cors());
-app.use(express.json());
 
-// Request logging middleware
+// Request logging middleware (before parsing so malformed requests are traced too).
 app.use((req, res, next) => {
+  const requestId = randomUUID();
+  res.setHeader('X-Request-Id', requestId);
   const startTime = Date.now();
   res.on('finish', () => {
     const duration = Date.now() - startTime;
     logger.info({
+      requestId,
       method: req.method,
-      path: req.originalUrl,
+      // Query strings can contain sensitive values; keep them out of logs.
+      path: req.originalUrl.split('?')[0],
       status: res.statusCode,
       duration: `${duration}ms`,
     });
   });
   next();
 });
+
+app.use(express.json());
 
 // Lightweight liveness probe (does not check database readiness).
 app.get('/health', (_req, res) => {
